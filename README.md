@@ -75,7 +75,6 @@ data/processed/      cleaned dataset
 notebooks/           T4Vr1-B3_notebook.ipynb  (run top to bottom)
 results/             results.csv, results_extra.csv
 figures/  tables/    generated plots and tables
-report/              short report (PDF)
 requirements.txt
 ```
 
